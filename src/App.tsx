@@ -560,7 +560,9 @@ export default function App() {
             <div
               ref={dockRef}
               onMouseMove={handleDockMouseMove}
-              className="group rounded-2xl rounded-tl-none bg-slate-950/95 p-4 sm:p-5 shadow-2xl space-y-3.5 dock-magic-border max-h-[calc(100vh-128px)] overflow-y-auto"
+              className={`group rounded-2xl rounded-tl-none bg-slate-950/95 p-4 sm:p-5 shadow-2xl space-y-3.5 dock-magic-border max-h-[calc(100vh-128px)] overflow-y-auto ${
+                isFullscreen ? 'dock-fullscreen-highlight' : ''
+              }`}
             >
               {/* Interactive Golden Starlight Cursor Halo, Twinkling Gold Particles & Falling CSS Snowflakes */}
               <div
